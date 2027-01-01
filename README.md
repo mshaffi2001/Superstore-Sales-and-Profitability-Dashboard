@@ -56,7 +56,6 @@ A Power BI project for the Sales & Marketing department of Superstore, covering 
 ## Tools
 
 - Microsoft Power BI Desktop
-- Power Query (data cleaning and transformation)
 - DAX (measures)
 - Power BI forecasting (with upper and lower bounds)
 
